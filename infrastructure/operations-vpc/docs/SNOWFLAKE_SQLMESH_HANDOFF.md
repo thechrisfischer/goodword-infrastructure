@@ -151,7 +151,7 @@ ALLOWED_IP_LIST = (
 {
   "account": "vsc91540.us-east-1",
   "user": "CHRIS",
-  "password": "eyJraWQiOiI2MTQ3NDE2NzU1OTc4MzU0IiwiYWxnIjoiRVMyNTYifQ.eyJwIjoiMzY2NDE0Njc2OjkzODAyMTM3MzQ5IiwiaXNzIjoiU0Y6MTA1NiIsImV4cCI6MTc5MDk3NzA4M30.OFYdiX71NYEzz2UyQZ_ejQr9xhibukDCGy85wZw2qkAk4R4Eq7xy3GH6-uMAuPCkMcKkYSX59rkBQTXpWBo7bw",
+  "password": "[REDACTED - Use AWS Secrets Manager]",
   "database": "GOODWORD_WH",
   "schema": "RAW",
   "warehouse": "COMPUTE_WH",
